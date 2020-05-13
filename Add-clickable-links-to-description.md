@@ -12,7 +12,9 @@ cal.google_url
 ```
 
 **EDIT / pre-save mode (url is just text)**
+
 ![google-calendar-description-link-save](https://user-images.githubusercontent.com/8590311/81838564-30f38c80-953e-11ea-8a7d-b7fbb69e1028.jpg)
 
 **VIEW mode (url is clickable)**
+
 ![google-calendar-description-link-view](https://user-images.githubusercontent.com/8590311/81838647-51bbe200-953e-11ea-9ee9-2bb65a451200.jpg)
