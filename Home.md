@@ -1,1 +1,2 @@
-Welcome to the add_to_calendar wiki!
+- [Add clickable links to description](https://github.com/jaredlt/add_to_calendar/wiki/Add-clickable-links-to-description)
+- [add_url_to_description explained](https://github.com/jaredlt/add_to_calendar/wiki/add_url_to_description-explained)
