@@ -1,2 +1,3 @@
 - [Add clickable links to description](https://github.com/jaredlt/add_to_calendar/wiki/Add-clickable-links-to-description)
 - [add_url_to_description explained](https://github.com/jaredlt/add_to_calendar/wiki/add_url_to_description-explained)
+- [How to add a multi-line description](https://github.com/jaredlt/add_to_calendar/wiki/How-to-add-a-multi-line-description)
