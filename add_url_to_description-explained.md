@@ -17,7 +17,14 @@ cal.google_url
 
 Most of the providers do not natively support the URL field even though it is quite useful. iCal do support the `URL` field so it makes sense to have it as an available attribute. So for the providers which do not support it, the gem will automatically add it to the description.
 
-## What if I have set a description and a URL
+### Native URL field support
+
+- Google: No
+- Yahoo: No
+- Office 365: No
+- iCal / *.ics: Yes (although apparently not all clients support it - they just ignore it if they don't)
+
+## What if I have set a description AND a URL
 
 It will add the URL after the description, on a double new line.
 
