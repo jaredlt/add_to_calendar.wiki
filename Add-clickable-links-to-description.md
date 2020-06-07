@@ -1,5 +1,7 @@
 Both Google and Yahoo will automatically make links clickable BUT they will only do this once you are in VIEW mode. If you are in EDIT mode (ie. before you save the calendar event) the url will only show as text and not a hyperlink
 
+- NB. Outlook.com and Office365 do not appear to work this way. Even if you pass in a full `<a href="...` into the body it does not appear to make the link clickable. If you know of a way to get this working please create an issue and let me know!
+
 ```ruby
 cal = AddToCalendar::URLs.new(
         start_datetime: Time.new(2020,12,12,13,30,00,0), 
