@@ -9,6 +9,8 @@ No gifts please
 
 Multi-line descriptions are created by passing a newline control character `\n` into the `description` String.
 
+- NB. Outlook.com and Office365 do not seem to work this way. If you know of a way to get this working please create an issue and let me know!
+
 ```ruby
 cal = AddToCalendar::URLs.new(
         start_datetime: Time.new(2020,12,12,13,30,00,0), 
